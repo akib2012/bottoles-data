@@ -1,0 +1,39 @@
+{
+  "waterButtons": [
+    {
+      "id": 1,
+      "label": "Drink Water",
+      "color": "blue",
+      "size": "medium",
+      "message": "Stay hydrated! 💧"
+    },
+    {
+      "id": 2,
+      "label": "Save Water",
+      "color": "green",
+      "size": "large",
+      "message": "Water saved is water earned 🌍"
+    },
+    {
+      "id": 3,
+      "label": "Boil Water",
+      "color": "red",
+      "size": "small",
+      "message": "Boiling water... ♨️"
+    },
+    {
+      "id": 4,
+      "label": "Filter Water",
+      "color": "teal",
+      "size": "medium",
+      "message": "Filtered fresh water 🚰"
+    },
+    {
+      "id": 5,
+      "label": "Cold Water",
+      "color": "skyblue",
+      "size": "large",
+      "message": "Refreshing cold water ❄️"
+    }
+  ]
+}
